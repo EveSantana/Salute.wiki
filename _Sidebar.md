@@ -5,6 +5,6 @@
 **Diagrama**
 * [Casos de Uso](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Casos-de-Uso)
 
-**Especificações**
+**Especificações de Caso de Uso**
 
 
