@@ -6,6 +6,6 @@
 * [Casos de Uso](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Casos-de-Uso)
 
 **Especificações de Caso de Uso**
-[Agenda Consulta](https://github.com/EveSantana/Salute/wiki/Agenda-Consulta)
+* [Agenda Consulta](https://github.com/EveSantana/Salute/wiki/Agenda-Consulta)
 
 
