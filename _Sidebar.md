@@ -7,5 +7,5 @@
 
 **Especificações de Caso de Uso**
 * [Agenda Consulta](https://github.com/EveSantana/Salute/wiki/Agenda-Consulta)
-
+* [Visualiza Consulta Marcada](https://github.com/EveSantana/Salute/wiki/Visualiza-Consulta-Marcada)
 
