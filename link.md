@@ -1,1 +1,0 @@
-https://github.com/GuilhermeZymberg/Salute/wiki
