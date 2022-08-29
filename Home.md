@@ -6,8 +6,8 @@ Gustavo Velecio| 22.120.044-7|
 Gustavo Versolato| 22.120.074-4|
 Patricia Helena| 22.120.042-1| 
 
-<img src="https://user-images.githubusercontent.com/99925877/166107945-a3899156-b675-4029-9ca8-b58ef72d5e30.png" width="550" height="400"/>
-
+<img src="https://user-images.githubusercontent.com/99925877/166107945-a3899156-b675-4029-9ca8-b58ef72d5e30.png" width="550" height="400"/><br>
+<br>[Projeto Original ](https://github.com/GuilhermeZymberg/Salute)<br>
 ***
 #### 1. Analise do cenário de negócio
  Atualmente, com o aumento da demanda da área da saúde devido a pandemia da COVID-19 e outras doenças, a área da saúde sofre com um alto nível de espera para o atendimento. O aplicativo visa facilitar a procura de atendimento e reduzir o deslocamento. O aplicativo conecta profissionais da saúde (pessoa jurídica. Obrigatório ter CNPJ além do documento do órgão) a pessoas físicas fazendo as transações pelo app.
