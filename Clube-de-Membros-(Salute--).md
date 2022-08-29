@@ -1,4 +1,4 @@
-|           | Caso de Uso| | |
+|           | Caso de Uso| | 
 |:-----------|--------------------------| --------------------------| 
 |Identificação | UC_06|
 |Função| Adesão ao Salute +|
