@@ -6,7 +6,7 @@
 |Pré-condições| Não ser cadastrado no sistema|
 |Pós-condições| Informações de cadastro são salvas no banco de dados|
 |Fluxo Principal|<strong>Ator</strong> <br> 1. Profissional solicita formulário de cadastro <br> 3. Profissional entra com seus dados e documentos comprobatórios <br> 7. Profissional recebe a notificação e acessa o aplicativo| <strong> Sistema </strong> <br> 2. O sistema disponibiliza o formulário para a entrada dos dados <br> 4. Verifica a formatação e envia os dados/documentos para um moderador. <br> 6. Sistema notifica que o profissional foi aprovado. | <strong> Moderador </strong> <br> 5. Moderador analisa os documentos e envia uma resposta. |
-|Fluxo Alternativo| 4.1- Sistema detecta dados inválidos. <br> 4.1.1 - Profissional é notificado que inseriu dados inválidos e refaz o cadastro. <br> 5.1 Moderador não aprova o cadastro do profissional por alguma irregularidade jurídica. <br>5.1.1 Profissional é notificado que não pôde ter o cadastro finalizado.| | | |
+|Fluxo de Exceção| 4.1- Sistema detecta dados inválidos. <br> 4.1.1 - Profissional é notificado que inseriu dados inválidos e refaz o cadastro. <br> 5.1 Moderador não aprova o cadastro do profissional por alguma irregularidade jurídica. <br>5.1.1 Profissional é notificado que não pôde ter o cadastro finalizado.| | | |
 |Inclusão|n/a|
 |Extensão| UC_0X Clube de Membros|
 
