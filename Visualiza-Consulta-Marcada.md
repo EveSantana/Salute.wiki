@@ -1,6 +1,6 @@
 |           | Caso de Uso|        |
 |:-----------|--------------------------| ----------|
-|Identificação | UC_03|
+|Identificação | UC_04|
 |Função| Visualizar a agenda de consultas marcadas|
 |Atores | Paciente/Profissional| 
 |Pré-condições| Login feito com sucesso| 
