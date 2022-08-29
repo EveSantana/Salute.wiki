@@ -1,6 +1,6 @@
 |           | Caso de Uso| | |
 |:-----------|--------------------------| --------------------------|  --------------------------|
-|Identificação | UC_01|
+|Identificação | UC_02|
 |Função| Cadastrar profissional da saúde no sistema|
 |Atores | Profissional, Moderador|
 |Pré-condições| Não ser cadastrado no sistema|
