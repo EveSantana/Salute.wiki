@@ -9,7 +9,7 @@
 * [(UC_01) | Login](https://github.com/EveSantana/Salute/wiki/Login)
 * [(UC_02) | Cadastra Profissional](https://github.com/EveSantana/Salute/wiki/Cadastra-Profissional)
 * [(UC_03) | Agenda Consulta](https://github.com/EveSantana/Salute/wiki/Agenda-Consulta)
-* [(UC_04) | Visualiza Consulta Marcada](https://github.com/EveSantana/Salute/wiki/Visualiza-Consulta-Marcada)
+* [(UC_04) | Visualiza Consulta Marcada](https://github.com/EveSantana/Salute/wiki/Visualiza-Consulta)
 * [(UC_05) | Pagamento](https://github.com/EveSantana/Salute/wiki/Pagamento)
 * [(UC_06) | Clube de Membros]()
 * [(UC_07) | Cancela Consulta]()
