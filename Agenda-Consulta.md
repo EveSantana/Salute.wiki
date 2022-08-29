@@ -1,6 +1,6 @@
 |           | Caso de Uso| |
 |:-----------|--------------------------| --------------------------|
-|Identificação | UC_02|
+|Identificação | UC_03|
 |Função| Agendar consulta médica|
 |Atores | Paciente|
 |Pré-condições| Login feito com sucesso|
