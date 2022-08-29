@@ -1,11 +1,12 @@
-|           | Caso de Uso|
-|:-----------|--------------------------|
+|           | Caso de Uso| | |
+|:-----------|--------------------------| --------------------------|  --------------------------|
 |Identificação | UC_01|
 |Função| Cadastrar profissional da saúde no sistema|
 |Atores | Profissional, Moderador|
-|Pré-condições| Página de cadastro é exibida|
+|Pré-condições| Não ser cadastrado no sistema|
 |Pós-condições| Informações de cadastro são salvas no banco de dados|
-|Fluxo Principal|1. Profissional clica na opção Cadastrar no menu<br>2. Profissional informa os dados de cadastro no formulário e clica no botão confirmar<br>3. Moderador recebe os dados de cadastro e aprova o Profissional no sistema<br>4. Profissional recebe notificação que o acesso ao sistema foi liberado
-|Fluxo Alternativo|3.1 Moderador não aprova o cadastro por dados inválidos<br>4.1 Profissional recebe notificação de acesso negado devido aos dados inválidos
+|Fluxo Principal|<strong>Ator</strong> <br> 1. Profissional solicita formulário de cadastro <br> 3. Profissional entra com seus dados e documentos comprobatórios <br> 7. Profissional recebe a notificação e acessa o aplicativo| <strong> Sistema </strong> <br> 2. O sistema disponibiliza o formulário para a entrada dos dados <br> 4. Verifica a formatação e envia os dados/documentos para um moderador. <br> 6. Sistema notifica que o profissional foi aprovado. | <strong> Moderador </strong> <br> 5. Moderador analisa os documentos e envia uma resposta. |
+|Fluxo Alternativo| 4.1- Sistema detecta dados inválidos. <br> 4.1.1 - Profissional é notificado que inseriu dados inválidos e refaz o cadastro. <br> 5.1 Moderador não aprova o cadastro do profissional por alguma irregularidade jurídica. <br>5.1.1 Profissional é notificado que não pôde ter o cadastro finalizado.| | | |
 |Inclusão|n/a|
 |Extensão| UC_0X Clube de Membros|
+
