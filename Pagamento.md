@@ -1,6 +1,6 @@
 |           | Caso de Uso| | |
 |:-----------|--------------------------| --------------------------|  --------------------------|
-|Identificação | UC_04|
+|Identificação | UC_05|
 |Função| Pagamentos de pedidos|
 |Atores | Paciente, Sistema de pagamento de externo|
 |Pré-condições| Ser cadastrado no sistema|
