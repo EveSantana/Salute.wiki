@@ -9,6 +9,6 @@
 * [(UC_01) | Cadastra Profissional](https://github.com/EveSantana/Salute/wiki/Cadastra-Profissional)
 * [(UC_02) | Agenda Consulta](https://github.com/EveSantana/Salute/wiki/Agenda-Consulta)
 * [(UC_03) | Visualiza Consulta Marcada](https://github.com/EveSantana/Salute/wiki/Visualiza-Consulta-Marcada)
-* [(UC_04) | Pagamento]()
+* [(UC_04) | Pagamento](https://github.com/EveSantana/Salute/wiki/Pagamento)
 
 
