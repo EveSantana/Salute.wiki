@@ -15,4 +15,16 @@
 * [(UC_07) | Cancela Consulta](https://github.com/EveSantana/Salute/wiki/Cancela-Consulta)
 
 **Diagrama de Classes**
+<br>loading...
 
+**Diagrama de Sequência**
+<br>loading...
+
+**Diagrama de Estados**
+<br>loading...
+
+**Diagrama de Atividades**
+<br>loading...
+
+**Diagrama de Componentes e Implantação**
+<br>loading...
