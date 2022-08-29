@@ -1,6 +1,6 @@
 |           | Caso de Uso|
 |:-----------|--------------------------|
-|Identificação | UC_0x|
+|Identificação | UC_01|
 |Função| Autenticar login no sistema|
 |Atores | Paciente, Profissional|
 |Pré-condições| Acesso às páginas Agenda Consulta, Pagamento, Visualiza Consulta Marcada, Cancela Consulta, Clube de Membros|
