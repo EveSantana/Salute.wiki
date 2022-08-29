@@ -11,8 +11,8 @@
 * [(UC_03) | Agenda Consulta](https://github.com/EveSantana/Salute/wiki/Agenda-Consulta)
 * [(UC_04) | Visualiza Consulta](https://github.com/EveSantana/Salute/wiki/Visualiza-Consulta)
 * [(UC_05) | Pagamento](https://github.com/EveSantana/Salute/wiki/Pagamento)
-* [(UC_06) | Clube de Membros]()
-* [(UC_07) | Cancela Consulta]()
+* [(UC_06) | Clube de Membros](https://github.com/EveSantana/Salute/wiki/Clube-de-Membros)
+* [(UC_07) | Cancela Consulta](https://github.com/EveSantana/Salute/wiki/Cancela-Consulta)
 
 **Diagrama de Classes**
 
