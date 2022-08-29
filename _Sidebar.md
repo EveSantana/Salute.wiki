@@ -2,14 +2,6 @@
 
 * [Home](https://github.com/EveSantana/Salute/wiki/)
 
-**Integrantes**
-* [Integrantes]
-Camylla: 22.217.005-2
-Evelyn: 22.219.002-7
-Gustavo Velecio: 22.120.044-7
-Gustavo Versolato: 22.120.074-4
-Patricia: 22.120.042-1
-
 **Diagrama**
 * [Casos de Uso](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Casos-de-Uso)
 
