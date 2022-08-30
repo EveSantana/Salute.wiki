@@ -1,3 +1,7 @@
+|           | Caso de Uso| | |
+|:-----------|--------------------------| --------------------------|  --------------------------|
+|Identificação | UC_05|
+|Função| Cadastrar profissional da saúde no sistema|
 |Atores | Paciente, Sistema de pagamento de externo|
 |Pré-condições| Ser cadastrado no sistema|
 |Pós-condições| n/a|
