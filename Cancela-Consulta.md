@@ -1,7 +1,7 @@
 |           | Caso de Uso| | |
 |:-----------|--------------------------| --------------------------|  --------------------------|
 |Identificação | UC_07|
-|Função| Cancelar |
+|Função| Cancelar consulta agendada |
 |Atores | Paciente, Profissional |
 |Pré-condições| Paciente/Profissional logado no sistema e ter uma consulta agendada|
 |Pós-condições| Atores serão notificados sobre cancelamento|
