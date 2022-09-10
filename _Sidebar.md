@@ -15,7 +15,7 @@
 * [(UC_07) | Cancela Consulta](https://github.com/EveSantana/Salute/wiki/Cancela-Consulta)
 
 **Diagrama de Classes**
-<br>[Pessoa](https://github.com/EveSantana/Salute/wiki/Pessoa)
+<br>(https://github.com/EveSantana/Salute/wiki/Pessoa)
 
 **Diagrama de Sequência**
 <br>loading...
