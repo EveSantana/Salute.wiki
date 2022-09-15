@@ -5,7 +5,7 @@
 **Diagramas**
 * [Casos de Uso](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Casos-de-Uso)<br>
 * [Diagrama de Classes](https://github.com/EveSantana/Salute/wiki/Diagrama)<br>
-* [Diagrama de Sequência](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Sequ%C3%AAncia)<br><br>
+* [Diagrama de Sequência](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Sequ%C3%AAncia)<br>
 
 **Especificações de Caso de Uso**
 * [(UC_01) | Login](https://github.com/EveSantana/Salute/wiki/Login)
