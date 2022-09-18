@@ -14,7 +14,7 @@
 ![](https://cdn.discordapp.com/attachments/1013930288151281789/1020957625367678996/sequencia.drawio.svg)
 
 ### UC_06 Clube de Membros
-![image](https://user-images.githubusercontent.com/71678490/190933175-ed1b0cb4-c539-4bc1-94aa-4144b0d1d2f2.png)
+![image](https://user-images.githubusercontent.com/71678490/190933236-e6d30bd3-80c8-4954-979f-906841bc60d5.png)
 
 ### UC_07 Cancela Consulta
 ![](https://github.com/EveSantana/Salute/blob/main/img/Diagrama%20Cancela%20Consulta.png?raw=true)
