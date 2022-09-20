@@ -6,6 +6,10 @@
 * [Casos de Uso](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Casos-de-Uso)<br>
 * [Diagrama de Classes](https://github.com/EveSantana/Salute/wiki/Diagrama)<br>
 * [Diagrama de Sequência](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Sequ%C3%AAncia)<br>
+* Diagrama de Estados (...)<br>
+* Diagrama de Atividades (...)<br>
+* Diagrama de Componentes e Implantação (...)
+
 
 **Especificações de Caso de Uso**
 * [(UC_01) | Login](https://github.com/EveSantana/Salute/wiki/Login)
@@ -15,9 +19,3 @@
 * [(UC_05) | Pagamento](https://github.com/EveSantana/Salute/wiki/Pagamento)
 * [(UC_06) | Clube de Membros](https://github.com/EveSantana/Salute/wiki/Clube-de-Membros)
 * [(UC_07) | Cancela Consulta](https://github.com/EveSantana/Salute/wiki/Cancela-Consulta)
-
-**Diagrama de Atividades**
-<br>loading...
-
-**Diagrama de Componentes e Implantação**
-<br>loading...
