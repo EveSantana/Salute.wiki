@@ -6,9 +6,9 @@
 * [Casos de Uso](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Casos-de-Uso)<br>
 * [Diagrama de Classes](https://github.com/EveSantana/Salute/wiki/Diagrama)<br>
 * [Diagrama de Sequência](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Sequ%C3%AAncia)<br>
-* Diagrama de Estados (...)<br>
-* Diagrama de Atividades (...)<br>
-* Diagrama de Componentes e Implantação (...)
+* Diagrama de Estados<br>
+* Diagrama de Atividades<br>
+* Diagrama de Componentes e Implantação
 
 
 **Especificações de Caso de Uso**
