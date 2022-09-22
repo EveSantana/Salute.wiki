@@ -13,7 +13,7 @@
 
 **Especificações de Caso de Uso**
 * [(UC_01) | Login](https://github.com/EveSantana/Salute/wiki/Login)
-* [(UC_02) | Cadastra Profissional](https://github.com/EveSantana/Salute/wiki/Cadastra-Profissional)
+* [(UC_02) | Cadastro](https://github.com/EveSantana/Salute/wiki/Cadastro)
 * [(UC_03) | Agenda Consulta](https://github.com/EveSantana/Salute/wiki/Agenda-Consulta)
 * [(UC_04) | Visualiza Consulta](https://github.com/EveSantana/Salute/wiki/Visualiza-Consulta)
 * [(UC_05) | Pagamento](https://github.com/EveSantana/Salute/wiki/Pagamento)
