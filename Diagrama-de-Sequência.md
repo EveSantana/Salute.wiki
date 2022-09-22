@@ -5,7 +5,7 @@
 ![image](https://user-images.githubusercontent.com/101369072/191636561-2a16205d-6a25-4c04-bf1d-4fc3f2dd28db.png)
 
 ### UC_03 Agenda Consulta
-![](https://github.com/EveSantana/Salute/blob/main/img/Diagrama%20Agenda%20Consulta.png?raw=true)
+![](https://github.com/EveSantana/Salute/blob/main/img/Agenda%20Consulta.drawio.png?raw=true)
 
 ### UC_04 Visualiza Consulta
 ![image](https://user-images.githubusercontent.com/101369072/191025089-19cc4284-db31-4faf-bbf4-4524ed09d2a1.png)
