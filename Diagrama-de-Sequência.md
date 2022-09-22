@@ -2,7 +2,7 @@
 ![](https://cdn.discordapp.com/attachments/689549685970567321/1020827993721016410/diagramaSequenciaLogin.drawio.png)
 
 ### UC_02 Cadastro
-![image](https://user-images.githubusercontent.com/101369072/191636561-2a16205d-6a25-4c04-bf1d-4fc3f2dd28db.png)
+![image](https://user-images.githubusercontent.com/101369072/191636936-fcc3b9c9-bdfa-4412-b175-293064e73283.png)
 
 ### UC_03 Agenda Consulta
 ![](https://github.com/EveSantana/Salute/blob/main/img/Agenda%20Consulta.drawio.png?raw=true)
