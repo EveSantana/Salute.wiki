@@ -12,7 +12,7 @@
 ![image](https://user-images.githubusercontent.com/101369072/191025089-19cc4284-db31-4faf-bbf4-4524ed09d2a1.png)
 
 ### UC_05 Pagamento
-![](https://cdn.discordapp.com/attachments/1013930288151281789/1020957625367678996/sequencia.drawio.svg)
+![](https://cdn.discordapp.com/attachments/1013930288151281789/1023729135597658122/sequencia.drawio_1.svg)
 
 ### UC_06 Clube de Membros
 ![image](https://user-images.githubusercontent.com/71678490/190933236-e6d30bd3-80c8-4954-979f-906841bc60d5.png)
