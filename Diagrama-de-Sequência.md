@@ -9,7 +9,7 @@
 ![](https://github.com/EveSantana/Salute/blob/main/img/Agenda%20Consulta.drawio.png?raw=true)
 
 ### UC_04 Visualiza Consulta
-![image](https://user-images.githubusercontent.com/101369072/191025089-19cc4284-db31-4faf-bbf4-4524ed09d2a1.png)
+![image](https://user-images.githubusercontent.com/101369072/192172594-29969858-7960-4564-831f-0e76d0314759.png)
 
 ### UC_05 Pagamento
 ![](https://cdn.discordapp.com/attachments/1013930288151281789/1023729135597658122/sequencia.drawio_1.svg)
