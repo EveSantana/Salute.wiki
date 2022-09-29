@@ -1,0 +1,1 @@
+* editar o pesquisaUsuario da classe pessoa, nao deveria pesquisar por cpf e sim por nome ou/e especialidade
