@@ -8,16 +8,16 @@ Autentica (ação)<br>
 Deleta cadastro (ação)<br>
 Pesquisa profissional (ação)<br>
 
-Diagramas
-WIP       Pessoa
-                Paciente, 
-                Profissional, 
-                moderador
-feito     Pedido
-WIP       Pagamento
-          Consulta
-          Salute+
-          Review
+* Diagramas<br><br>
+WIP...................Pessoa<br>
+Pendente...........Paciente,<br>
+Pendente...........Profissional,<br>
+Pendente...........moderador<br>
+feito..................Pedido<br>
+WIP...................Pagamento<br>
+Pendente........Consulta<br>
+Pendente........Salute+<br>
+Pendente........Review<br>
 -------------------------------------------------
 Pedido:
 -------------------------------------------------
