@@ -1,2 +1,1 @@
-
-![](https://cdn.discordapp.com/attachments/1013930288151281789/1022314602857508884/DiagramaClasses.drawio_1.drawio.svg)
+![image](https://user-images.githubusercontent.com/71678490/193299096-8a5e9acf-5bab-4188-8067-e8ea693693f7.png)
