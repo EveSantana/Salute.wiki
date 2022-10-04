@@ -13,9 +13,9 @@ WIP...................Pessoa<br>
 Pendente...........Paciente,<br>
 Pendente...........Profissional,<br>
 Pendente...........moderador<br>
-feito..................Pedido<br>
+feito..................Pedido(Patricia)<br>
 WIP...................Pagamento<br>
-Pendente........Consulta<br>
+WIP........Consulta(Patricia)<br>
 Feito........Salute+(Gustavo)<br>
 Pendente........Review<br>
 -------------------------------------------------
