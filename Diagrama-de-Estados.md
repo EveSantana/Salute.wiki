@@ -16,7 +16,7 @@ Pendente...........moderador<br>
 feito..................Pedido<br>
 WIP...................Pagamento<br>
 Pendente........Consulta<br>
-Pendente........Salute+<br>
+Feito........Salute+(Gustavo)<br>
 Pendente........Review<br>
 -------------------------------------------------
 Pedido:
@@ -25,5 +25,9 @@ Pedido:
 
 Pessoa: (nao ta pronto)
 ![image](https://user-images.githubusercontent.com/37374749/192918179-97e8f42c-e002-47b9-8581-31c76d25db63.png)
+
+Salute+:
+![image](https://user-images.githubusercontent.com/71678490/193891047-54c2cca9-ba28-4347-8de4-92217882efcc.png)
+
 
 
