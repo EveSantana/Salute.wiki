@@ -1,5 +1,5 @@
 * Diagramas<br><br>
-Pendente...........Profissional,<br>
+Pendente...........Profissional(Versolato)<br>
 Pendente...................Pagamento(Evelyn)<br>
 -------------------------------------------------
 Pedido:
