@@ -1,15 +1,5 @@
-Ações da Classe Pessoa >>
-
-|waiting|<br>
-depois segue para as ações;
-cada ação tem seus proprios estados
-Cadastra um usuario/profissional (ação)<br>
-Autentica (ação)<br>
-Deleta cadastro (ação)<br>
-Pesquisa profissional (ação)<br>
-
 * Diagramas<br><br>
-WIP...................Pessoa<br>
+Feito...................Pessoa(Camylla)<br>
 Pendente...........Paciente,<br>
 Pendente...........Profissional,<br>
 Pendente...........moderador<br>
