@@ -1,7 +1,12 @@
 * Diagramas<br><br>
 Pendente...........Profissional(Versolato)<br>
-Pendente...................Pagamento(Evelyn)<br>
+
 -------------------------------------------------
+Pagamento:
+----------
+![PagamentoEstado drawio](https://cdn.discordapp.com/attachments/1013930288151281789/1027000993579278386/Pagamento.drawio_1.svg)
+<br>
+
 Pedido:
 ----------
 ![LoginEstado drawio](https://user-images.githubusercontent.com/99925809/193905077-3b9f84e8-45ba-4b8a-b37d-5c341f2e0a66.png)
