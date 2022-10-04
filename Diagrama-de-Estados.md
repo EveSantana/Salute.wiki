@@ -1,9 +1,6 @@
 * Diagramas<br><br>
-Pendente...........Paciente,<br>
 Pendente...........Profissional,<br>
-Pendente...........moderador<br>
 Pendente...................Pagamento(Evelyn)<br>
-Pendente........Review<br>
 -------------------------------------------------
 Pedido:
 ----------
