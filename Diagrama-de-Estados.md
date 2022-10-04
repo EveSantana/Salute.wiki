@@ -20,15 +20,15 @@ Salute+:
 <br>
 Moderador:
 -------
-![image](https://user-images.githubusercontent.com/101369072/193945360-3dd10f24-f53d-4ad6-ac2b-51cfb303d05c.png)
+![image](https://user-images.githubusercontent.com/101369072/193947620-56bd8f72-fa1b-49f5-95bf-0250001862b4.png)
 <br>
 Review:
 -------
-![image](https://user-images.githubusercontent.com/101369072/193945438-684d5ec2-91fc-41b1-bcd6-74aed3cfa856.png)
+![image](https://user-images.githubusercontent.com/101369072/193947545-1bd3def9-d5ff-4bda-8a20-17897c10ddd2.png)
 <br>
 Paciente:
 -------
-![image](https://user-images.githubusercontent.com/101369072/193945529-78e8d2f8-3f74-47dc-a164-f8878dd28d8c.png)
+![image](https://user-images.githubusercontent.com/101369072/193947455-38e747a3-d59c-4ab0-93ce-03275d393983.png)
 <br>
 
 
