@@ -21,6 +21,19 @@ Salute+:
 -------
 ![image](https://user-images.githubusercontent.com/71678490/193891047-54c2cca9-ba28-4347-8de4-92217882efcc.png)
 <br>
+Moderador:
+-------
+![image](https://user-images.githubusercontent.com/101369072/193945360-3dd10f24-f53d-4ad6-ac2b-51cfb303d05c.png)
+<br>
+Review:
+-------
+![image](https://user-images.githubusercontent.com/101369072/193945438-684d5ec2-91fc-41b1-bcd6-74aed3cfa856.png)
+<br>
+Paciente:
+-------
+![image](https://user-images.githubusercontent.com/101369072/193945529-78e8d2f8-3f74-47dc-a164-f8878dd28d8c.png)
+<br>
+
 
 
 
