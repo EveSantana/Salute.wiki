@@ -35,6 +35,9 @@ Paciente:
 -------
 ![image](https://user-images.githubusercontent.com/101369072/193947455-38e747a3-d59c-4ab0-93ce-03275d393983.png)
 <br>
+Profissional
+-------
+![image](https://user-images.githubusercontent.com/71678490/193950247-1456766f-ec8d-4566-ac0e-8c69c77b759a.png)
 
 
 
