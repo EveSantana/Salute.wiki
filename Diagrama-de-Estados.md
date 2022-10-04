@@ -1,12 +1,8 @@
 * Diagramas<br><br>
-Feito...................Pessoa(Camylla)<br>
 Pendente...........Paciente,<br>
 Pendente...........Profissional,<br>
 Pendente...........moderador<br>
-feito..................Pedido(Patricia)<br>
-WIP...................Pagamento<br>
-WIP........Consulta(Patricia)<br>
-Feito........Salute+(Gustavo)<br>
+Pendente...................Pagamento(Evelyn)<br>
 Pendente........Review<br>
 -------------------------------------------------
 Pedido:
