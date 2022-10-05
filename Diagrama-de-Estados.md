@@ -1,5 +1,4 @@
 Pessoa:
-----------
 ![](https://github.com/EveSantana/Salute/blob/main/img/Diagrama%20de%20Estado%20Pessoa.drawio.png?raw=true)<br>
 
 Profissional
