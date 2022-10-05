@@ -7,7 +7,7 @@
 * [Diagrama de Classes](https://github.com/EveSantana/Salute/wiki/Diagrama)<br>
 * [Diagrama de Sequência](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Sequ%C3%AAncia)<br>
 * [Diagrama de Estados](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Estados)<br>
-* Diagrama de Atividades<br>
+* [Diagrama de Atividades](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Atividades)<br>
 * Diagrama de Componentes e Implantação
 
 
