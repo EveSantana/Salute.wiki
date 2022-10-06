@@ -2,13 +2,13 @@
 ... <br><br>
 
 ## Agenda Consulta
-... <br><br>
+estado inicial -> cliente loga no app -> <br>
+-> buscar por especialidade -> seleciona especialidade -> <br>
+-> seleciona data e horario disponiveis -> seleciona pagamento -> <br>
+-> se pagamento efetuado -> atualiza agenda(paciente, profissional) -> envia notificacao de agendamento (paciente, profissional) -> finaliza pedido -> fim <br>
+-> senao pagamento rejeitado -> envia notificacao ao paciente -> fim <br>
 
-estado inicial -> cliente loga no app -> 
--> buscar por especialidade -> seleciona especialidade ->
--> seleciona data e horario disponiveis -> seleciona pagamento ->
--> se pagamento efetuado -> atualiza agenda(paciente, profissional) -> envia notificacao de agendamento (paciente, profissional) -> finaliza pedido -> fim
--> senao pagamento rejeitado -> envia notificacao ao paciente -> fim
+<br><br>
 
 ## Pagamento
 
