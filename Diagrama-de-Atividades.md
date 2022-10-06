@@ -12,7 +12,7 @@ estado inicial -> cliente loga no app -> <br>
 
 ## Pagamento
 
-![image](https://user-images.githubusercontent.com/101369072/194191367-c4f65a5d-cc8a-4a57-ae59-f6a8122b044b.png)
+![image](https://user-images.githubusercontent.com/101369072/194192626-1df745cb-e9a3-4ed9-b906-2613374de078.png)
 
 ... <br><br>
 
