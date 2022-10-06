@@ -19,7 +19,8 @@ Pagamento:
 
 Pedido:
 ----------
-![LoginEstado drawio](https://user-images.githubusercontent.com/99925809/193905077-3b9f84e8-45ba-4b8a-b37d-5c341f2e0a66.png)<br>
+![LoginEstado drawio](https://user-images.githubusercontent.com/99925809/194189565-5fa509a6-6ac3-4ec1-98d3-f5a1ad8b062d.svg)
+
 
 Consulta:
 ---------
