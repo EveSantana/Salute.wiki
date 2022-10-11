@@ -8,7 +8,7 @@
 
 ## Pagamento
 (fazer crescimento na vertical para melhorar a visualizacao)<br><br>
-![image](https://user-images.githubusercontent.com/101369072/195212261-25f8ab06-6731-4e2a-9359-a95f6a737212.png)
+![image](https://user-images.githubusercontent.com/101369072/195212533-4058ff0c-6548-489c-83c0-3faa08c2a3a8.png)
 
 -----------------
 <br>
