@@ -7,4 +7,4 @@
 <br><br>
 
 ## Pagamento
-![image](https://user-images.githubusercontent.com/101369072/195212651-44302205-f7e9-4582-8eab-a822eb3636f1.png)
+![image](https://user-images.githubusercontent.com/101369072/195213562-38da3c03-8679-42ed-9835-bb51af07f322.png)
