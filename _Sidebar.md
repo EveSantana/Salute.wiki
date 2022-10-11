@@ -8,7 +8,7 @@
 * [Diagrama de Sequência](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Sequ%C3%AAncia)<br>
 * [Diagrama de Estados](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Estados)<br>
 * [Diagrama de Atividades](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Atividades)<br>
-* Diagrama de Componentes e Implantação
+* [Diagrama de Componentes e Implantação](https://github.com/EveSantana/Salute/wiki/Diagrama-de-Componentes-e-Implanta%C3%A7%C3%A3o)
 
 
 **Especificações de Caso de Uso**
