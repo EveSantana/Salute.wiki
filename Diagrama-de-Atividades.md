@@ -8,8 +8,7 @@
 
 ## Pagamento
 (fazer crescimento na vertical para melhorar a visualizacao)<br><br>
-![image](https://user-images.githubusercontent.com/101369072/195212533-4058ff0c-6548-489c-83c0-3faa08c2a3a8.png)
-
+![image](https://user-images.githubusercontent.com/101369072/195212651-44302205-f7e9-4582-8eab-a822eb3636f1.png)
 -----------------
 <br>
 exemplo de fluxo (agenda consulta):<br>
