@@ -1,3 +1,5 @@
+# Diagrama de Componentes
+
 ## Páginas do App Salute
 CLIENTE
 Index -> login, cadastro
@@ -40,3 +42,6 @@ Database:
 <br><br><br>
 esboço<br>
 ![diagrama-de-componentes drawio](https://user-images.githubusercontent.com/37374749/195217905-a8c1be52-2d5d-4438-9b6b-ef5565339a2b.png)
+
+# Diagrama de Implantação
+...
