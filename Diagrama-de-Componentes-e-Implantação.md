@@ -6,7 +6,8 @@ Bloco: classes java (.java)<br>
 Bloco: database (tabelas)<br>
 Verificar necessidade de camadas de aplicacao e quais serao os servidores: servidor de pagamento deve ficar separado? eh necessario servidor de login?
 
+Agora está correto, confirmamos com o Destro
+
 <br><br>
 
-Refazer:
-![image](https://user-images.githubusercontent.com/101369072/196083004-42814cb6-f32a-4154-b830-021e9c81ff3a.png)
+![TesteDiagramaImplantação drawio](https://user-images.githubusercontent.com/71678490/196304306-352bb5b6-d25c-4be7-81f7-4cccfe904913.png)
