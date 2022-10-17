@@ -1,5 +1,6 @@
 ## Operação Completa
 ![operacao drawio](https://user-images.githubusercontent.com/71678490/196072141-fa7a5aa9-8035-44f3-aec3-6455f0fa8f20.png)
+![operacao drawio](https://user-images.githubusercontent.com/71678490/196244566-16947d98-4848-4fea-a809-ab30cfbec77c.png)
 <br><br>
 
 ## Agenda Consulta
